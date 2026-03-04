@@ -1,0 +1,55 @@
+$primary-color: #f4c2c2;
+$text-color: #333;
+$card-bg: #fff;
+
+@mixin card-shadow {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    &:hover {
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+}
+
+
+.product-card {
+    background: $card-bg;
+    color: $text-color;
+    padding: 20px;
+    border-radius: 12px;
+    width: 320px;
+    font-family: Arial, sans-serif;
+    
+    @include card-shadow; 
+
+    &__image {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    &__title {
+        font-size: 22px;
+        margin: 0 0 10px;
+        color: $primary-color;
+    }
+
+    &__description {
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 0 0 20px;
+    }
+
+    &__btn {
+        background: $primary-color;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 6px;
+        cursor: pointer;
+        width: 100%;
+        font-size: 16px;
+        
+        &:hover {
+            background: darken($primary-color, 10%);
+        }
+    }
+}
